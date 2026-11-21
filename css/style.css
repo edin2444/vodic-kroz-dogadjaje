@@ -37,6 +37,12 @@
 #favoriti{
     opacity: 0;
     height: 67px;
+    background-color: #fec826;
+}
+.visina{
+    opacity: 0;
+    height: 67px;
+    background-color: #ffd350 !important;
 }
 .anim1{
     animation-name: anim1;

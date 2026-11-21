@@ -40,7 +40,7 @@
       <div class="col-sm-12">
         <h2 class="center anim1">Naši događaji</h2>
       </div>
-      <div class="col-sm-12 col-md-6">
+      <div class="col-sm-12 col-md-4">
         <div class="accordion anim1" id="btn1">
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingOne">
@@ -48,7 +48,7 @@
                 Filter
               </button>
             </h2>
-            <div id="filter" class="accordion-collapse collapse" data-bs-parent="#btn1">
+            <div id="filter" class="accordion-collapse collapse">
               <div class="accordion-body checks">
                 <label style="cursor: pointer;"><input type="radio" id="svi" name="filter" value="svi" style="cursor: pointer;" onchange="Filter()" checked>&nbsp;Svi događaji</label><br>
                 <label style="cursor: pointer;"><input type="radio" id="koncert" name="filter" value="koncert" style="cursor: pointer;" onchange="Filter()">&nbsp;Koncerti</label><br>
@@ -60,23 +60,35 @@
           </div>
         </div>
       </div>
-      <div class="col-sm-12 col-md-6">
-        <button class="btn btn-info d-block w-100 text-center anim1" id="favoriti" type="button" onclick="PrikaziFav()">
+      <div class="col-sm-12 col-md-4">
+        <button class="btn d-block w-100 text-center anim1" id="favoriti" type="button" onclick="PrikaziFav()">
           Prikaži samo omiljene
         </button>
+      </div>
+      <div class="col-sm-12 col-md-4">
+        <div class="dropdown">
+          <button class="btn w-100 dropdown-toggle visina anim1" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+            Sortiraj po:
+          </button>
+          <div class="dropdown-menu w-100 text-center" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="#" data-sort="asc">Datum - rastuce</a>
+            <a class="dropdown-item" href="#" data-sort="desc">Datum - opadajuce</a>
+            <a class="dropdown-item" href="#" id="ResetSort">Resetuj sortiranje</a>
+          </div>
+        </div>
       </div>
     </div>
     <div class="row g-4">
       <div class="col-sm-12">
         <h5 class="center anim1 filtertext">Svi događaji</h5>
+        <h5 id="nema" class="AnimCard2" style="text-align: center;">Broj događaja ide ovde...</h5>
       </div>
       <div class="row g-4" id="događaji">
-        <h5 id="nema" class="AnimCard2" style="text-align: center;">Broj događaja ide ovde...</h5>
         <!-- Ovde idu kartice -->
       </div>
     </div>
 </main>
 </body>
 <script defer src="js/script.js"></script>
-<script src="bootstrap_5.3.8/js/bootstrap.min.js"></script>
+<script src="bootstrap_5.3.8/js/bootstrap.bundle.min.js"></script>
 </html>
